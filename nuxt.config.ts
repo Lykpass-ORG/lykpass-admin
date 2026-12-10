@@ -13,7 +13,7 @@ export default defineNuxtConfig({
     },
   },
   vite: { plugins: [tailwindcss()] },
-  colorMode: { preference: 'system', fallback: 'light', dataValue: 'theme', classSuffix: '', storageKey: 'theme' },
+  colorMode: { preference: 'system', fallback: 'light', dataValue: 'theme', classSuffix: '', storageKey: 'theme', disableTransition: true },
   fonts: {
     families: [
       { name: 'Bricolage Grotesque', provider: 'google', weights: [500, 700, 800] },
